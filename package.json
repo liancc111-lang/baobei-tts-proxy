@@ -1,0 +1,13 @@
+{
+  "name": "baobei-tts-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "宝贝学习乐园 · 极简 TTS 代理：调用火山引擎豆包 / OpenAI 情感语音。密钥只在服务端，不进前端。",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

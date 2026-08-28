@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "functions": {
+    "api/tts.js": { "maxDuration": 30 }
+  }
+}
